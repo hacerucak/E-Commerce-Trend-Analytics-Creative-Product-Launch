@@ -1,0 +1,11 @@
+# Gizli anahtarlar — ASLA yüklenmemeli
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Çıktı dosyaları (istersen bu satırı silip Excel'i de versiyonlayabilirsin)
+*.xlsx

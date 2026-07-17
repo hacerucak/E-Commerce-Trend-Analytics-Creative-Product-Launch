@@ -1,0 +1,20 @@
+YEREL GÖRSEL KLASÖRÜ
+====================
+
+simulasyon_ureteci.py içinde GORSEL_MODU = "local" seçtiğinde, script
+bu klasördeki dosyaların TAM (mutlak) yollarını Excel'e yazar. Power BI
+bu yerel dosyalardan resmi çeker — internet gerekmez, 403 hatası olmaz.
+
+NASIL KULLANILIR:
+1. Kendi görsellerini (tarot, davetiye, kart vb.) buraya kopyala.
+2. Dosyaları 1.jpg, 2.jpg, 3.jpg ... şeklinde sırayla adlandır.
+3. simulasyon_ureteci.py içinde:
+      GORSEL_MODU = "local"
+      YEREL_GORSEL_SAYISI = <buradaki dosya sayısı>
+   olarak ayarla.
+4. Scripti çalıştır. Excel'deki Image_URL sütununda tam dosya yolları oluşur.
+
+NOT: Şu an klasörde örnek olarak 3 adet temsilî görsel (teknoloji logosu) var.
+Bunlar sadece yapının çalıştığını göstermek içindir; kendi görsellerinle
+değiştirmelisin. Görselleri Unsplash/Pexels gibi ücretsiz ve lisansı uygun
+kaynaklardan indirebilirsin.
