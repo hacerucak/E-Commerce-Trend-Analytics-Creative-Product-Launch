@@ -126,6 +126,26 @@ paneli güncelleyin.
 └── Etsy_Tarot_Analizii.pbix # Power BI paneli
 ```
 
+## 🖼️ Panel Görüntüsü
+
+![Power BI Paneli](ekran_goruntuleri/panel.png)
+
+> Panel; ürün görsel galerisi, Bestseller_Score sıralaması, kategori dilimleyici
+> ve son güncelleme zaman damgasını bir arada sunar.
+
+## 🔮 Gelecek Geliştirmeler
+
+- **Canlı API entegrasyonu:** Etsy Open API onayı alındığında `etsy_toplayici.py`
+  ile gerçek pazar verisine geçiş (mimari zaten hazır).
+- **Trend zaman serisi:** Günlük çalıştırma verilerini biriktirerek ürün/kategori
+  bazında zaman içindeki skor değişimini izleme.
+- **Genişletilmiş kategori kapsamı:** Daha fazla niş (poster, dijital planlayıcı,
+  özel gün ürünleri) ve otomatik kategori keşfi.
+- **Skor modelinin iyileştirilmesi:** Ağırlıkların gerçek satış sonuçlarıyla
+  kalibrasyonu; sezonluk etkilerin (tatil, özel günler) modele dahil edilmesi.
+- **Fiyat öneri motoru:** Rakip fiyat dağılımına göre optimal fiyat aralığı önerisi.
+- **Otomatik raporlama:** Panelin belirli aralıklarla PDF/e-posta olarak dağıtımı.
+
 ## 🧠 Bu Projeden Çıkarımlar
 
 - Teknik kısıtlamalar karşısında **problemi yeniden çerçeveleme** ve çalışan
@@ -225,6 +245,27 @@ Then open `Etsy_Tarot_Analizii.pbix` and refresh via **Home → Refresh**.
 - API keys live in `.env`, excluded from the repo via `.gitignore`.
 - No plaintext keys anywhere in the code.
 - `.env.example` is provided as a shareable template without real keys.
+
+## 🖼️ Dashboard Preview
+
+![Power BI Dashboard](ekran_goruntuleri/panel.png)
+
+> The dashboard combines a product image gallery, Bestseller_Score ranking,
+> a category slicer, and a last-updated timestamp.
+
+## 🔮 Future Enhancements
+
+- **Live API integration:** Switch to real market data via `etsy_toplayici.py`
+  once Etsy Open API approval is granted (architecture already in place).
+- **Trend time series:** Accumulate daily runs to track score changes over time
+  per product/category.
+- **Expanded category coverage:** More niches (posters, digital planners, occasion
+  products) and automatic category discovery.
+- **Scoring model refinement:** Calibrate weights against real sales outcomes;
+  incorporate seasonal effects (holidays, special occasions).
+- **Price recommendation engine:** Suggest an optimal price range based on
+  competitor price distribution.
+- **Automated reporting:** Scheduled PDF/email distribution of the dashboard.
 
 ## 🧠 Key Takeaways
 
